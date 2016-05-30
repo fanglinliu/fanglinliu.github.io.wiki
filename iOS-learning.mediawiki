@@ -1,0 +1,7 @@
+MVC vs MVP vs MMVM
+https://medium.com/ios-os-x-development/ios-architecture-patterns-ecba4c38de52#.9cj7d6gn8
+https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel
+NAT traversal ICE/STUN/TURN
+OAuth2, authorization code grant type.
+HTTP 2.0 HPAK
+WebSocket  message/ stream 
