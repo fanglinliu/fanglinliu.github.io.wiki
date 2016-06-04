@@ -5,3 +5,6 @@ https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel
 # # OAuth2, authorization code grant type.
 # # HTTP 2.0 HPAK
 # # WebSocket  message/ stream 
+
+
+## Logs and crash reports for Apps run in iOS simulator can be found in OSX App Console and "~/Library/Logs/DiagnosticReports/"
