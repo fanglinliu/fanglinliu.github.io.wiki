@@ -8,3 +8,7 @@ https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel
 
 
 Logs and crash reports for Apps run in iOS simulator can be found in OSX App Console and "~/Library/Logs/DiagnosticReports/"
+
+
+To see a list of available simulators, use the instruments command:
+$ xcrun instruments -s devices
