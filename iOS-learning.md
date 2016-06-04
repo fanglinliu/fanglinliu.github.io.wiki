@@ -12,3 +12,4 @@ Logs and crash reports for Apps run in iOS simulator can be found in OSX App Con
 
 To see a list of available simulators, use the instruments command:
 $ xcrun instruments -s devices
+$ xcrun instruments -s devices
