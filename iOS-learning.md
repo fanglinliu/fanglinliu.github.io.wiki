@@ -13,3 +13,6 @@ Logs and crash reports for Apps run in iOS simulator can be found in OSX App Con
 To see a list of available simulators, use the instruments command:
 
 $ xcrun instruments -s devices
+
+# Where to find the logs that is printed using NSLog in iOS simulator.
+iOS Simulator > Menu Bar > Debug > Open System Log
