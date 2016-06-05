@@ -16,3 +16,5 @@ $ xcrun instruments -s devices
 
 # Where to find the logs that is printed using NSLog in iOS simulator.
 iOS Simulator > Menu Bar > Debug > Open System Log
+
+ "Develop menu in desktop safari that lets you see the iOS simulator console: Develop -> iPhone Simulator -> site name" 
