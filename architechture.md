@@ -1,1 +1,2 @@
-借鉴后端流行的微服务架构模式，iOS和Android client是不是也可以用微服务架构。RabbbitMQ是一个Mediator。 所有组件都想RabbitMQ去注册。 每个组件就是一个MicroService. RabbitMQ可以实现RPC, Publish-Subscribe 模式。
+借鉴后端流行的微服务架构模式，iOS和Android client是不是也可以用微服务架构。RabbbitMQ是一个Mediator。 所有组件都想RabbitMQ去注册。 每个组件就是一个MicroService. RabbitMQ可以实现RPC, Publish-Subscribe 模式。、
+服务端的微服务类似于客户端的IoC
