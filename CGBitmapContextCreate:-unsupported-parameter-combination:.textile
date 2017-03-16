@@ -1,0 +1,41 @@
+
+2017-03-16 19:24:25.991105 WebExSquared[8046:2726475] 
+CGBitmapContextCreate: unsupported parameter combination:
+ 	8 integer bits/component;
+ 	24 bits/pixel;
+	RGB color space model; kCGImageAlphaNone;
+	5760 bytes/row.
+Valid parameters for RGB color space model are:
+	16  bits per pixel,		 5  bits per component,		 kCGImageAlphaNoneSkipFirst
+	32  bits per pixel,		 8  bits per component,		 kCGImageAlphaNoneSkipFirst
+	32  bits per pixel,		 8  bits per component,		 kCGImageAlphaNoneSkipLast
+	32  bits per pixel,		 8  bits per component,		 kCGImageAlphaPremultipliedFirst
+	32  bits per pixel,		 8  bits per component,		 kCGImageAlphaPremultipliedLast
+	64  bits per pixel,		 16 bits per component,		 kCGImageAlphaPremultipliedLast
+	64  bits per pixel,		 16 bits per component,		 kCGImageAlphaNoneSkipLast
+	64  bits per pixel,		 16 bits per component,		 kCGImageAlphaPremultipliedLast|kCGBitmapFloatComponents
+	64  bits per pixel,		 16 bits per component,		 kCGImageAlphaNoneSkipLast|kCGBitmapFloatComponents
+	128 bits per pixel,		 32 bits per component,		 kCGImageAlphaPremultipliedLast|kCGBitmapFloatComponents
+	128 bits per pixel,		 32 bits per component,		 kCGImageAlphaNoneSkipLast|kCGBitmapFloatComponents
+See Quartz 2D Programming Guide (available online) for more information.
+Mar 16 19:24:26  WebExSquared[8046] <Error>: 
+	CGBitmapContextCreate: unsupported parameter combination:
+	 	8 integer bits/component;
+	 	24 bits/pixel;
+		RGB color space model; kCGImageAlphaNone;
+		5760 bytes/row.
+	Valid parameters for RGB color space model are:
+		16  bits per pixel,		 5  bits per component,		 kCGImageAlphaNoneSkipFirst
+		32  bits per pixel,		 8  bits per component,		 kCGImageAlphaNoneSkipFirst
+		32  bits per pixel,		 8  bits per component,		 kCGImageAlphaNoneSkipLast
+		32  bits per pixel,		 8  bits per component,		 kCGImageAlphaPremultipliedFirst
+		32  bits per pixel,		 8  bits per component,		 kCGImageAlphaPremultipliedLast
+		64  bits per pixel,		 16 bits per component,		 kCGImageAlphaPremultipliedLast
+		64  bits per pixel,		 16 bits per component,		 kCGImageAlphaNoneSkipLast
+		64  bits per pixel,		 16 bits per component,		 kCGImageAlphaPremultipliedLast|kCGBitmapFloatComponents
+		64  bits per pixel,		 16 bits per component,		 kCGImageAlphaNoneSkipLast|kCGBitmapFloatComponents
+		128 bits per pixel,		 32 bits per component,		 kCGImageAlphaPremultipliedLast|kCGBitmapFloatComponents
+		128 bits per pixel,		 32 bits per component,		 kCGImageAlphaNoneSkipLast|kCGBitmapFloatComponents
+	See Quartz 2D Programming Guide (available online) for more information.
+2017-03-16T11:24:25.989, VERBOSE, 11b0b, OnTrace:362, [2] [AudioEngine] INFO: [CheckPoint][Statistics][Encodethread]current buffer frames = 15,dropped = 0,rate = 0.00,avgRate = 0.00,total Dropped = 0,totCap = 4817, cap diff = 195,this=0x10e8cfa70
+(lldb) 
